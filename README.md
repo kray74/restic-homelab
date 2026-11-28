@@ -6,9 +6,9 @@ Custom [restic](https://restic.net) build for my homelab.
 
 Specify backup repository via `RESTIC_*` environment variables.
 Create a directory `backup` with the following files:
-- `include` - containing list of files to backup
-- `exclude` - containing list of files to exclude from backup. Optional, useful if you using wildcards in the include file
-- `pre-backup.sh` - shell script to execute before backup. Optional
+- `include` - containing list of files and directories to backup
+- `exclude` - containing list of files and directories to exclude from the backup. Optional
+- `pre-backup.sh` - shell script to execute before the backup. Optional
 
 Bind mount `backup` directory to `/backup`. And do not forget to mount data to backup.
 
