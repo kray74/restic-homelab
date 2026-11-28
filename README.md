@@ -14,7 +14,7 @@ Bind mount `backup` directory to `/backup`. And do not forget to mount data to b
 
 ### Example
 
-```systemd
+```ini
 [Unit]
 Description=EXAMPLE backup container
 
